@@ -38,5 +38,12 @@ If needed/wanted you can after release change version to a development version i
 ```
 version = "0.6.0-dev.0"
 ```
+# Release cleanup
 
+Go to the created release
+
+* Change title to something like `Eclipse Kuksa databroker-perf 0.3.1`
+* Write something about it, possibly generate release notes comparing with previous release
+
+See also proposed changes in https://github.com/eclipse-kuksa/kuksa-databroker/pull/111
 
