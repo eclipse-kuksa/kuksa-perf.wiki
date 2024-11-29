@@ -44,6 +44,12 @@ Go to the created release
 
 * Change title to something like `Eclipse Kuksa databroker-perf 0.3.1`
 * Write something about it, possibly generate release notes comparing with previous release
+* Set as pre-release
+* Then publish it
 
 See also proposed changes in https://github.com/eclipse-kuksa/kuksa-databroker/pull/111
+
+# Notify Kuksa Project lead
+
+So that he/she can decide if the "pre-release" tag can be removed
 
